@@ -7,6 +7,16 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+## `deadpool_imap` - [0.1.4](https://github.com/primait/imap.rs/compare/deadpool_imap-v0.1.3...deadpool_imap-v0.1.4) - 2026-11-30
+
+### Other
+- release v0.1.4 ([#103](https://github.com/primait/imap.rs/pull/103))
+
+## `imap_session` - [0.1.4](https://github.com/primait/imap.rs/compare/imap_session-v0.1.3...imap_session-v0.1.4) - 2026-11-30
+
+### Other
+- *(deps)* bump async-imap from 0.11.2 to 0.12.0 ([#94](https://github.com/primait/imap.rs/pull/94))
+
 ## `imap_session` - [0.1.4](https://github.com/primait/imap.rs/compare/imap_session-v0.1.3...imap_session-v0.1.4) - 2026-11-30
 
 ### Other
